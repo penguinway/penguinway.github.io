@@ -111,6 +111,7 @@ export default defineSolitudeConfig({
       },
       beian: [
         { name: '赣ICP备2022008380号', url: 'https://beian.miit.gov.cn/' },
+        { name: '萌ICP备20230950号', url: 'https://icp.gov.moe/20230950.html' },
       ],
     },
     // 示例歌单不是站长的，先关闭；评论服务未接入（旧站 twikooEnvId 为空）。
