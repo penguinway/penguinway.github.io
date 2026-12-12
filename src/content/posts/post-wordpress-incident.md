@@ -1,5 +1,6 @@
 ---
 title: "WordPress 被入侵之后：我把博客搬到了 Astro 静态站"
+cover: /img/covers/post-wordpress-incident.webp
 date: 2026-11-09T22:30:00+08:00
 description: "一次 WordPress 核心漏洞导致的建号、删号与投毒，以及把博客彻底迁到 Astro 静态站的复盘。"
 categories: ["服务器折腾那些事"]

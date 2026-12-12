@@ -1,5 +1,6 @@
 ---
 title: "使用开源项目搭建自用图床"
+cover: /img/covers/post-435.webp
 date: 2023-05-23T15:27:34.000Z
 url: /posts/435.html
 categories: ["服务器折腾那些事"]

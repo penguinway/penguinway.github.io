@@ -48,16 +48,19 @@ export default defineSolitudeConfig({
         {
           title: '2023贡橙杯CTF院赛Write-UP',
           url: '/posts/53360.html',
+          cover: '/img/covers/post-53360.webp',
           label: '荐',
         },
         {
           title: 'Electron音视频播放器开发踩坑',
           url: '/posts/62818.html',
+          cover: '/img/covers/post-62818.webp',
           label: '荐',
         },
         {
           title: 'Electron音视频播放器开发踩坑2',
           url: '/posts/15605.html',
+          cover: '/img/covers/post-15605.webp',
           label: '荐',
         },
       ],
